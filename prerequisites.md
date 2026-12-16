@@ -11,4 +11,5 @@ All four are provisioned to run Debian 12 bookworm.
 
 They are all setup on VM Workstation Pro
 
-<img src="/k8s_screenshots/prereq.png" alt="VMworkstation Pro with four virtual machines" width="400" height="600">
+<img src="/k8s_screenshots/prereq.png" alt="VMworkstation Pro with four virtual machines">
+
